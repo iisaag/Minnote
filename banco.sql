@@ -17,6 +17,7 @@ CREATE TABLE categorias (
   nome_categoria VARCHAR(100) NOT NULL,
   cor VARCHAR(20),
   id_usuario INT,
+  descricao TEXT, 
   FOREIGN KEY (id_usuario) REFERENCES usuarios(id_usuario)
 );
  
